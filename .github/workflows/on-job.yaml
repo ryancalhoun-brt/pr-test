@@ -1,0 +1,12 @@
+on:
+  workflow_run:
+    workflows: [Pull Request]
+
+jobs:
+  foo:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "$GH"
+        env:
+          GH: ${{ toJson(github.event) }}
