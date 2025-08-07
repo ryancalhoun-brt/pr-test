@@ -7,9 +7,9 @@ jobs:
   job-one:
     runs-on: ubuntu-latest
     steps:
-      - run: true
+      - run: false
 
   job-two:
     runs-on: ubuntu-latest
     steps:
-      - run: false
+      - run: true

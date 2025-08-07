@@ -2,7 +2,7 @@ on:
   pull_request:
 
 jobs:
-  job-two:
+  job-one:
     runs-on: ubuntu-latest
     steps:
       - run: true
