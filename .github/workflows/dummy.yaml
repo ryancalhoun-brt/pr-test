@@ -1,0 +1,8 @@
+on:
+  pull_request:
+
+jobs:
+  job-one:
+    runs-on: ubuntu-latest
+    steps:
+      - run: true
